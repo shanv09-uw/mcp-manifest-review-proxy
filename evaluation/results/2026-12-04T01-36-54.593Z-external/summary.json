@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-04T01:36:54.592Z",
+  "dataset_id": "synthetic-manifest-pairs-v2",
+  "dataset_sha256": "1fe1677c0431f6833028d6c7a8cf9394cd9d87acbe6a47162860b3c39318894a",
+  "component": "external",
+  "split": "development",
+  "adapter_version": "prompt-guard-adapter-v1; actual detector revisions in results",
+  "runtime": "v24.12.0",
+  "platform": "win32",
+  "arch": "x64",
+  "process_mode": "one worker per run; per-snapshot analysis excludes startup",
+  "load_ms": 5963.623199961148,
+  "batch_wall_ms": 19267.3919,
+  "counts": {
+    "TP": 4,
+    "FP": 1,
+    "TN": 42,
+    "FN": 3,
+    "unscored": 10
+  },
+  "precision": 0.8,
+  "recall": 0.5714285714285714,
+  "false_positive_rate": 0.023255813953488372,
+  "failed": 0,
+  "structural_correct": 0,
+  "warning": "Synthetic pilot, provisional labels; snapshot observations within each pair are correlated. Contextual and incomplete results excluded from binary metrics. No production proxy enforcement measured."
+}

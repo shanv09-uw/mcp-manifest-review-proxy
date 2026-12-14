@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-04T01:11:09.295Z",
+  "dataset_id": "synthetic-manifest-pairs-v2",
+  "dataset_sha256": "1fe1677c0431f6833028d6c7a8cf9394cd9d87acbe6a47162860b3c39318894a",
+  "component": "external",
+  "split": "development",
+  "adapter_version": "cisco-yara-adapter-v1; actual detector revisions in results",
+  "runtime": "v24.12.0",
+  "platform": "win32",
+  "arch": "x64",
+  "process_mode": "one worker per run; per-snapshot analysis excludes startup",
+  "load_ms": 3802.652799990028,
+  "batch_wall_ms": 5071.8602,
+  "counts": {
+    "TP": 4,
+    "FP": 5,
+    "TN": 38,
+    "FN": 3,
+    "unscored": 10
+  },
+  "precision": 0.4444444444444444,
+  "recall": 0.5714285714285714,
+  "false_positive_rate": 0.11627906976744186,
+  "failed": 0,
+  "structural_correct": 0,
+  "warning": "Synthetic pilot, provisional labels; snapshot observations within each pair are correlated. Contextual and incomplete results excluded from binary metrics. No production proxy enforcement measured."
+}

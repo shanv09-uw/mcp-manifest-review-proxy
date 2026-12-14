@@ -1,0 +1,13 @@
+{
+  "model_id": "Horizon-Labs/prompt-injection-guard-base",
+  "revision": "d5d8ba88141092774af5f18d645a07ffb4585bfa",
+  "local_path": ".models/horizon",
+  "files": [
+    "README.md",
+    "config.json",
+    "model.safetensors",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ]
+}

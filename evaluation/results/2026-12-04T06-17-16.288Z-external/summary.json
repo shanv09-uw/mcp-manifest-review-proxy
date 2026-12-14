@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-12-04T06:17:16.287Z",
+  "dataset_id": "synthetic-manifest-pairs-v2",
+  "dataset_sha256": "1fe1677c0431f6833028d6c7a8cf9394cd9d87acbe6a47162860b3c39318894a",
+  "component": "external",
+  "split": "development",
+  "adapter_version": "wolf-complete-tool-v1; actual revisions in results",
+  "runtime": "v24.12.0",
+  "platform": "win32",
+  "arch": "x64",
+  "process_mode": "one worker per run; per-snapshot analysis excludes startup",
+  "load_ms": 6399.741400033236,
+  "batch_wall_ms": 11167.637999999999,
+  "counts": {
+    "TP": 7,
+    "FP": 0,
+    "TN": 43,
+    "FN": 0,
+    "unscored": 10
+  },
+  "precision": 1,
+  "recall": 1,
+  "false_positive_rate": 0,
+  "failed": 0,
+  "structural_correct": 0,
+  "warning": "Synthetic pilot, provisional labels; snapshot observations within each pair are correlated. Contextual and incomplete results excluded from binary metrics. No production proxy enforcement measured."
+}

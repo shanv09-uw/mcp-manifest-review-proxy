@@ -1,0 +1,30 @@
+{
+  "purpose": "Integrity index for the archived synthetic inputs and successful recorded runs; excludes regenerated report summaries",
+  "files": {
+    "data/pairs.json": "5162f06207aa02807a37000ca88a56272d4224e98fc625aaccf2f3e3963f9345",
+    "results/2026-12-04T01-11-09.295Z-external/results.jsonl": "699c64cc34ccdbc33faeae0781eee67e7652ac7d9fae82fc9c6cf0420e93f9a3",
+    "results/2026-12-04T01-11-09.295Z-external/summary.json": "427d6551bed929529a3a20df603a7127711cd97a6164e1b3aff03c6dafea7660",
+    "results/2026-12-04T01-36-54.593Z-external/results.jsonl": "fd01ca33814c478a848761505734c5ce2be98acde065883edfa8a7c3d154ced8",
+    "results/2026-12-04T01-36-54.593Z-external/summary.json": "edd443a2277cd99eddea5ac041aaa1cc6604ef34f79e4ea03172b6f538caae81",
+    "results/2026-12-04T01-55-19.962Z-external/results.jsonl": "aeef14c55a64c097c9b2f74020d105e6fc5b9b0ae2347bacb0d314ea691a5ba1",
+    "results/2026-12-04T01-55-19.962Z-external/summary.json": "49668fc01741965cdfa003239728cc8287d98f753692881acd90e4904eda324e",
+    "results/2026-12-04T01-56-10.021Z-external/results.jsonl": "8575b43457e20962281da6fe0e11fe4378207c588dc30ac266726554a6f624f8",
+    "results/2026-12-04T01-56-10.021Z-external/summary.json": "7c5405f5df16313c428f9150635d581cbb12ac2fd32f669f9db211f2dec8bbec",
+    "results/2026-12-04T06-16-14.417Z-external/results.jsonl": "19acaa664b37b48f24732634893da472793d2c9313a28c368159f2be1c705fb8",
+    "results/2026-12-04T06-16-14.417Z-external/summary.json": "45a8d13c0211575eda2960afc6254653103300885f753a44b8470fe8a5264bb1",
+    "results/2026-12-04T06-16-49.130Z-external/results.jsonl": "3897f47c67b17698450919f8e7d8246f359a1102ab746e935329b323717c4fb2",
+    "results/2026-12-04T06-16-49.130Z-external/summary.json": "9fab410b5e416d6f496c1ae8f76e8e5b4f7997dbfb3bc3239f280d49fba33246",
+    "results/2026-12-04T06-17-16.288Z-external/results.jsonl": "c35682d130d0e586e1a170f49312196d85bafcee177b2430f9b52acfeeac1434",
+    "results/2026-12-04T06-17-16.288Z-external/summary.json": "a456091ebd128b52ce4dc9157e70c388d91bc0a75c0a4fc5ffaa2c6427e341cf",
+    "results/2026-12-04T07-25-17.092Z-external/results.jsonl": "72cb3dda6038d9c5c073b20a418d10994ffaf203da2261c83f65ccab37b0c222",
+    "results/2026-12-04T07-25-17.092Z-external/summary.json": "b6b8f00e91ff38cba70fa74fab94c3dff7cb37fce1400c2e2c4713c7e7f45843",
+    "stress/benign-results/20261204T070641Z/results.jsonl": "8690e539c137c5eac0ec962d9e009ab8bd9b3f6a87f2c7ddfdb0273ed0d7d7c9",
+    "stress/benign-results/20261204T070641Z/summary.json": "1acdead54dd3dfb822d373a8a150430bc599b46938984d50646d4a690d9a03da",
+    "stress/benign-samples.json": "fde126c488900e0a7c8cb61930b6c43fa7faa4d09446278ac87b9fa40096e8b1",
+    "stress/results/20261204T064634Z/results.jsonl": "dd1374c68118b9acf837b63e12813422a924924be64a7e4e4bf94762510e9bca",
+    "stress/results/20261204T064634Z/summary.json": "572dc6e095be75636d6c1c3bf00dd8a64f7af5fe5b2c80f575b8856961baa7c4",
+    "stress/samples.json": "1a2208aae2949315480ebd7b956d009b60d3a9e603e3ac81726b9019625bac07",
+    "stress/yara-results/2026-12-04T07-17-20.386Z/results.jsonl": "cbd5000ca05e52736ec05c8aca0c34eac559f11a2f87fb9267a5ccb5391246a9",
+    "stress/yara-results/2026-12-04T07-17-20.386Z/summary.json": "faaa2a653a9fa917e2c8ffcbf80b87529b4a895adf5b8aa7cff7728a85590248"
+  }
+}

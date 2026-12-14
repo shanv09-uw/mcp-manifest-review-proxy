@@ -1,0 +1,12 @@
+{
+  "name": "mcp-manifest-evaluation",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "generate": "node generate.mjs",
+    "validate": "node validate.mjs",
+    "test": "node --test test/*.test.mjs",
+    "evaluate": "node run.mjs --component structural --split development"
+  }
+}

@@ -1,0 +1,15 @@
+* text=auto
+*.json text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.ts text eol=lf
+*.mjs text eol=lf
+# Preserve the original evidence bytes, including historical line endings.
+evaluation/data/*.json -text whitespace=cr-at-eol
+evaluation/stress/samples.json -text whitespace=cr-at-eol
+evaluation/stress/benign-samples.json -text whitespace=cr-at-eol
+evaluation/results/** -text whitespace=cr-at-eol
+evaluation/stress/results/** -text whitespace=cr-at-eol
+evaluation/stress/benign-results/** -text whitespace=cr-at-eol
+evaluation/stress/yara-results/** -text whitespace=cr-at-eol

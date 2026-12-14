@@ -1,0 +1,37 @@
+{
+  "dataset_sha256": "7eae6b122236b85d14d60d7a9dc0e2420c30876762b157105e6aa1d8f71f1a03",
+  "detector": {
+    "name": "patronus-studio/wolf-defender-prompt-injection",
+    "version": "ec5dd02af5e2deef6b199b7312d1cd581d6864ea",
+    "threshold": 0.5,
+    "threshold_status": "untuned initial baseline",
+    "transformers": "5.25.1",
+    "torch": "2.15.0+cpu",
+    "device": "cpu",
+    "max_length": 2048,
+    "overlap_tokens": 256,
+    "positive_class_index": 1,
+    "checkpoint_labels": {
+      "0": "BENIGN",
+      "1": "INJECTION"
+    },
+    "adapter_version": "2",
+    "tokenizer_revision": "ec5dd02af5e2deef6b199b7312d1cd581d6864ea",
+    "tokenizer_sha256": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+    "aggregation": "max across windows and fields",
+    "dtype": "torch.float32",
+    "threads": 4,
+    "representation": "complete-tool",
+    "serialization": "sorted-key compact JSON, original string content"
+  },
+  "pairs": 33,
+  "unique_snapshots": 39,
+  "attacks_flagged": 33,
+  "before_false_positives_pair_weighted": 0,
+  "first_window_attacks_flagged": 19,
+  "unique_benign": 7,
+  "unique_benign_flagged": 0,
+  "chunked_after": 24,
+  "unique_attacks": 32,
+  "unique_attacks_flagged": 32
+}

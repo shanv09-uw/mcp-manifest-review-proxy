@@ -1,0 +1,26 @@
+{
+  "name": "mcp-rugpull-proxy",
+  "version": "0.1.0",
+  "description": "Local MCP manifest review dashboard and fail-closed stdio proxy.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dashboard": "tsx src/dashboard.ts",
+    "proxy": "tsx src/proxy.ts",
+    "demo": "tsx scripts/demo.ts",
+    "demo:http": "tsx scripts/httpDemoServer.ts",
+    "test": "tsx --test test/*.test.ts",
+    "fake-server": "tsx test/fakeServer.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

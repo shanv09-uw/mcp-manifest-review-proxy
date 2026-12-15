@@ -15,14 +15,17 @@ This repository contains the working implementation, its focused tests, syntheti
 
 ```mermaid
 flowchart LR
-  IDE[IDE / MCP client] <-->|stdio| Proxy
-  Proxy <-->|stdio or Streamable HTTP| Server[MCP server]
-  Proxy <-->|local approval API| Dashboard[Dashboard service]
-  User[User in browser] <--> Dashboard
-  Dashboard <--> DB[(SQLite)]
-  Dashboard --> Wolf[Local Wolf worker]
-  Wolf -->|advisory findings| Dashboard
+    IDE[IDE / MCP client] <-->|stdio| P[Proxy]
+    P <-->|stdio| S[Local MCP server]
+    P <-->|Streamable HTTP| H[Remote MCP server]
+    P <-->|Local approval API| A[Approval service]
+    U[User in browser] <-->|Review and decision| A
+    A <--> DB[(SQLite)]
+    A --> W[Local Wolf worker]
+    W -->|Advisory findings| A
 ```
+
+The two upstream branches are alternatives for a configured proxy connection. The Wolf worker does not call MCP tools and does not make approval decisions.
 
 ## Requirements
 
